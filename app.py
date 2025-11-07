@@ -2,7 +2,7 @@
 #Churn -> 1 yes , 0 No
 #Scaler is imported as Scaler.pkl
 #Model is imported as Model.pkl
-#Order of X->'Age', 'Gender', 'Tenure', 'MonthlyCharges '
+#Order of X->'Age', 'Gender', 'Tenure', 'MonthlyCharges'
 
 import streamlit as st 
 import joblib
