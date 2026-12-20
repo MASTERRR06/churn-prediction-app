@@ -1,0 +1,34 @@
+{
+  "best_model": "random_forest",
+  "features": [
+    "Age",
+    "Tenure",
+    "MonthlyCharges",
+    "Gender",
+    "ContractType",
+    "InternetService",
+    "TechSupport"
+  ],
+  "class_balance": {
+    "churn": 883,
+    "stay": 117
+  },
+  "logistic_regression": {
+    "cv_accuracy": 0.8762500000000001,
+    "test_accuracy": 0.88,
+    "test_f1": 0.927710843373494,
+    "test_auc": 0.9523458609678211
+  },
+  "knn": {
+    "cv_accuracy": 0.9487499999999999,
+    "test_accuracy": 0.95,
+    "test_f1": 0.9723756906077348,
+    "test_auc": 0.992876443134365
+  },
+  "random_forest": {
+    "cv_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "test_f1": 1.0,
+    "test_auc": 1.0
+  }
+}
