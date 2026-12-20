@@ -3,6 +3,10 @@
 A machine learning project that predicts whether a customer is likely to churn,
 with a Streamlit web app for interactive predictions.
 
+![App input form](app-screenshot.png)
+
+![Prediction result](app-screenshot-result.png)
+
 ## Features used
 
 | Feature | Type |
